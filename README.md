@@ -80,5 +80,4 @@ text=%EA%B9%80%EC%8A%B9%EC%9A%B0&fontSize=48&fontColor=ffffff&animation=fadeIn&f
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:002452,100:5170ff&height=120&section=footer" width="100%" />
-
 </div>
