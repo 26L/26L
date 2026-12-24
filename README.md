@@ -1,8 +1,5 @@
 <!-- 헤더 배너 -->
-<img src="https://capsule-render.vercel.app/api?
-type=waving&color=0:5170ff,100:002452&
-height=240&section=header&
-text=%EA%B9%80%EC%8A%B9%EC%9A%B0&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&fontSize=65" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5170ff,100:002452&height=240&section=header&text=%EA%B9%80%EC%8A%B9%EC%9A%B0&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
 <p align="center">
 <b>
