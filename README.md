@@ -32,6 +32,7 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 </div>
 <br>
+<br>
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=26L&show_icons=true&hide_border=true&count_private=true&title_color=002452&icon_color=5170ff&text_color=53595f&bg_color=ffffff" height="200"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=26L&layout=compact&hide_border=true&langs_count=8&title_color=002452&text_color=53595f&bg_color=ffffff" height="200"/>
