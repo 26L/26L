@@ -19,30 +19,23 @@ text=%EA%B9%80%EC%8A%B9%EC%9A%B0&fontSize=48&fontColor=ffffff&animation=fadeIn&f
 ---
 
 <h2>Tech Stack</h2>
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <div align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=26L&show_icons=true&hide_border=true&count_private=true&title_color=002452&icon_color=5170ff&text_color=53595f&bg_color=ffffff" height="140"/>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=26L&layout=compact&hide_border=true&langs_count=8&title_color=002452&text_color=53595f&bg_color=ffffff"/>
-      </div>
-    </td>
-    <td valign="center" width="50%">
-      <div align="center">
-        <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white"/>
-        <img src="https://img.shields.io/badge/LeRobot-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-        <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge"/><br>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-      </div>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=26L&show_icons=true&hide_border=true&count_private=true&title_color=002452&icon_color=5170ff&text_color=53595f&bg_color=ffffff" height="140"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=26L&layout=compact&hide_border=true&langs_count=8&title_color=002452&text_color=53595f&bg_color=ffffff"/>
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LeRobot-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge"/><br>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+</div>
 
 <!-- <img src="https://img.shields.io/badge/NVIDIA%20Isaac%20Sim-76B900?style=flat&logo=nvidia&logoColor=white"/> -->
 ---
